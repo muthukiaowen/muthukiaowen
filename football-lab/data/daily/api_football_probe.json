@@ -1,19 +1,19 @@
 {
- "checked_at_utc": "2026-11-28 12:02",
+ "checked_at_utc": "2026-11-28 22:10",
  "status_http": 200,
  "plan": "Free",
  "active": true,
  "requests": {
-  "current": 1,
+  "current": 2,
   "limit_day": 100
  },
  "status_errors": "[]",
  "fixtures_today_http": 200,
- "fixtures_today_count": 1230,
+ "fixtures_today_count": 1228,
  "fixtures_today_errors": "[]",
  "fixtures_today_leagues": 295,
  "fixtures_today_sample": {
-  "France - Coupe de France": 33,
+  "France - Coupe de France": 32,
   "Scotland - FA Cup": 19,
   "Germany - U19 Bundesliga": 15,
   "Netherlands - Derde Divisie": 15,
