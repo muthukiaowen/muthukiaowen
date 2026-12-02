@@ -1,34 +1,34 @@
 {
- "generated_at_utc": "2026-12-01 05:54",
+ "generated_at_utc": "2026-12-02 07:03",
  "pipeline_version": "DAILY-1.1",
  "engine_version": "GC-1.1",
  "frozen_total": 72,
  "predictions": 72,
  "abstentions": 0,
- "awaiting_result": 21,
+ "awaiting_result": 20,
  "chain_intact": true,
  "overall": {
-  "scored": 51,
-  "model_correct": 23,
-  "model_accuracy": 0.451,
+  "scored": 52,
+  "model_correct": 24,
+  "model_accuracy": 0.4615,
   "accuracy_95ci": [
-   0.3227,
-   0.5862
+   0.3334,
+   0.595
   ],
-  "most_likely_pick_correct": 23,
+  "most_likely_pick_correct": 24,
   "draw_picks": 2,
   "draw_picks_correct": 0,
-  "always_home_correct": 20,
+  "always_home_correct": 21,
   "outcomes": {
-   "H": 20,
+   "H": 21,
    "D": 12,
    "A": 19
   },
-  "model_brier": 0.6946,
-  "base_rate_brier": 0.6699,
-  "model_log_loss": 1.1267,
-  "base_rate_log_loss": 1.1051,
-  "mean_pick_probability": 0.5453
+  "model_brier": 0.6895,
+  "base_rate_brier": 0.6661,
+  "model_log_loss": 1.1195,
+  "base_rate_log_loss": 1.0997,
+  "mean_pick_probability": 0.5439
  },
  "by_competition": {
   "BL1": {
@@ -170,27 +170,27 @@
    "mean_pick_probability": 0.5684
   },
   "PL": {
-   "scored": 5,
-   "model_correct": 3,
-   "model_accuracy": 0.6,
+   "scored": 6,
+   "model_correct": 4,
+   "model_accuracy": 0.6667,
    "accuracy_95ci": [
-    0.2307,
-    0.8824
+    0.3,
+    0.9032
    ],
-   "most_likely_pick_correct": 3,
+   "most_likely_pick_correct": 4,
    "draw_picks": 0,
    "draw_picks_correct": 0,
-   "always_home_correct": 2,
+   "always_home_correct": 3,
    "outcomes": {
-    "H": 2,
+    "H": 3,
     "D": 0,
     "A": 3
    },
-   "model_brier": 0.6794,
-   "base_rate_brier": 0.6512,
-   "model_log_loss": 1.1675,
-   "base_rate_log_loss": 1.0725,
-   "mean_pick_probability": 0.5182
+   "model_brier": 0.6374,
+   "base_rate_brier": 0.6215,
+   "model_log_loss": 1.0984,
+   "base_rate_log_loss": 1.0311,
+   "mean_pick_probability": 0.5103
   },
   "PPL": {
    "scored": 5,
@@ -331,6 +331,29 @@
    "model_log_loss": 1.0351,
    "base_rate_log_loss": 1.0685,
    "mean_pick_probability": 0.4958
+  },
+  "2026-12-01": {
+   "scored": 1,
+   "model_correct": 1,
+   "model_accuracy": 1.0,
+   "accuracy_95ci": [
+    0.2065,
+    1.0
+   ],
+   "most_likely_pick_correct": 1,
+   "draw_picks": 0,
+   "draw_picks_correct": 0,
+   "always_home_correct": 1,
+   "outcomes": {
+    "H": 1,
+    "D": 0,
+    "A": 0
+   },
+   "model_brier": 0.4274,
+   "base_rate_brier": 0.4729,
+   "model_log_loss": 0.7531,
+   "base_rate_log_loss": 0.8242,
+   "mean_pick_probability": 0.4709
   }
  },
  "by_pipeline_version": {
@@ -358,27 +381,27 @@
    "mean_pick_probability": 0.5582
   },
   "DAILY-1.1": {
-   "scored": 19,
-   "model_correct": 8,
-   "model_accuracy": 0.4211,
+   "scored": 20,
+   "model_correct": 9,
+   "model_accuracy": 0.45,
    "accuracy_95ci": [
-    0.2314,
-    0.6372
+    0.2582,
+    0.6579
    ],
-   "most_likely_pick_correct": 8,
+   "most_likely_pick_correct": 9,
    "draw_picks": 2,
    "draw_picks_correct": 0,
-   "always_home_correct": 6,
+   "always_home_correct": 7,
    "outcomes": {
-    "H": 6,
+    "H": 7,
     "D": 3,
     "A": 10
    },
-   "model_brier": 0.6915,
-   "base_rate_brier": 0.6937,
-   "model_log_loss": 1.1207,
-   "base_rate_log_loss": 1.1298,
-   "mean_pick_probability": 0.5235
+   "model_brier": 0.6783,
+   "base_rate_brier": 0.6827,
+   "model_log_loss": 1.1023,
+   "base_rate_log_loss": 1.1145,
+   "mean_pick_probability": 0.5209
   }
  },
  "calibration": [
@@ -390,21 +413,21 @@
   },
   {
    "bin": "0.2-0.3",
-   "n": 46,
-   "mean_predicted": 0.2471,
-   "observed": 0.2174
+   "n": 47,
+   "mean_predicted": 0.2461,
+   "observed": 0.2128
   },
   {
    "bin": "0.3-0.4",
-   "n": 22,
-   "mean_predicted": 0.3393,
-   "observed": 0.4091
+   "n": 23,
+   "mean_predicted": 0.3387,
+   "observed": 0.3913
   },
   {
    "bin": "0.4-0.5",
-   "n": 17,
-   "mean_predicted": 0.4495,
-   "observed": 0.6471
+   "n": 18,
+   "mean_predicted": 0.4507,
+   "observed": 0.6667
   },
   {
    "bin": "0.5-0.6",
