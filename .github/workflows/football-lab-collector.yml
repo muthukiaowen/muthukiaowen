@@ -1,15 +1,17 @@
 name: Football Lab results collector
 # Saves every finished match (all leagues) with its UTC time, scores and round. Scores and dates only: no odds.
-# Runs daily at 01:17 UTC (04:17 EAT) and collects the two previous UTC days, so late-night matches that were
-# still being played at the first pass are picked up on the second. Each day's file is rewritten whole, so
-# re-running never duplicates a match. Two requests a day against a free allowance of 100.
+# The free plan only answers for yesterday, today and tomorrow (UTC), so each run collects yesterday.
+# It runs twice: 01:17 UTC (04:17 EAT), and again at 09:17 UTC (12:17 EAT) to pick up matches that were still
+# being played at the first pass. Each day's file is rewritten whole, one row per fixture id, so the second run
+# replaces the first and nothing is duplicated. Two requests a day against a free allowance of 100.
 on:
   schedule:
     - cron: '17 1 * * *'
+    - cron: '17 9 * * *'
   workflow_dispatch:
     inputs:
       day:
-        description: 'UTC day to collect (YYYY-MM-DD). Empty = the two previous days.'
+        description: 'UTC day to collect (YYYY-MM-DD); the free plan allows yesterday, today or tomorrow. Empty = yesterday.'
         required: false
         default: ''
 permissions:
@@ -31,8 +33,6 @@ jobs:
           if [ -n "$DAY" ]; then
             python football-lab/collector/collect_day.py "$DAY" football-lab/data/results_daily
           else
-            python football-lab/collector/collect_day.py "$(date -u -d '2 days ago' +%F)" football-lab/data/results_daily
-            sleep 7
             python football-lab/collector/collect_day.py "$(date -u -d 'yesterday' +%F)" football-lab/data/results_daily
           fi
       - name: Commit
