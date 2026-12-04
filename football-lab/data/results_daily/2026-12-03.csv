@@ -1,0 +1,164 @@
+fixture_id,utc_time,league_id,country,league,season,round,home_id,home,away_id,away,home_goals_90,away_goals_90,status
+1653394,2026-12-03T00:00:00+00:00,253,USA,Major League Soccer,2026,Round of 16,1609,New England Revolution,1599,Philadelphia Union,2,1,FT
+1653640,2026-12-03T00:00:00+00:00,396,Nicaragua,Primera Division,2026,Apertura - Semi-finals,4647,UNAN Managua,4644,Managua,1,5,FT
+1492480,2026-12-03T00:30:00+00:00,71,Brazil,Serie A,2026,Regular Season - 38,134,Atletico Paranaense,126,Sao Paulo,1,1,FT
+1492481,2026-12-03T00:30:00+00:00,71,Brazil,Serie A,2026,Regular Season - 38,118,Bahia,1062,Atletico-MG,2,1,FT
+1492482,2026-12-03T00:30:00+00:00,71,Brazil,Serie A,2026,Regular Season - 38,794,RB Bragantino,124,Fluminense,2,1,FT
+1492483,2026-12-03T00:30:00+00:00,71,Brazil,Serie A,2026,Regular Season - 38,135,Cruzeiro,119,Internacional,3,2,FT
+1492484,2026-12-03T00:30:00+00:00,71,Brazil,Serie A,2026,Regular Season - 38,127,Flamengo,132,Chapecoense-sc,0,0,FT
+1492485,2026-12-03T00:30:00+00:00,71,Brazil,Serie A,2026,Regular Season - 38,130,Gremio,7848,Mirassol,1,0,FT
+1492486,2026-12-03T00:30:00+00:00,71,Brazil,Serie A,2026,Regular Season - 38,121,Palmeiras,147,Coritiba,1,1,FT
+1492487,2026-12-03T00:30:00+00:00,71,Brazil,Serie A,2026,Regular Season - 38,1198,Remo,131,Corinthians,0,3,FT
+1492488,2026-12-03T00:30:00+00:00,71,Brazil,Serie A,2026,Regular Season - 38,128,Santos,120,Botafogo,4,0,FT
+1492489,2026-12-03T00:30:00+00:00,71,Brazil,Serie A,2026,Regular Season - 38,133,Vasco DA Gama,136,Vitoria,3,0,FT
+1645563,2026-12-03T00:30:00+00:00,344,Bolivia,Primera División,2026,Apertura - 28,3707,Oriente Petrolero,3702,Bolívar,1,3,FT
+1653474,2026-12-03T00:30:00+00:00,266,Chile,Primera B,2026,Semi-finals,2345,San Marcos de Arica,2327,Antofagasta,1,2,FT
+1648056,2026-12-03T01:00:00+00:00,1028,World,CONCACAF Central American Cup,2026,Final,820,CS Cartagines,822,LD Alajuelense,0,0,FT
+1653477,2026-12-03T01:00:00+00:00,234,Honduras,Liga Nacional,2026,Apertura - Quarter-finals,1059,Lobos Upnfm,1055,CD Motagua,2,3,FT
+1651158,2026-12-03T01:30:00+00:00,239,Colombia,Primera A,2026,Clausura - Quadrangular - 4,1137,Atletico Nacional,1139,Santa Fe,1,1,FT
+1653395,2026-12-03T01:30:00+00:00,253,USA,Major League Soccer,2026,Round of 16,20787,St. Louis City,1616,Los Angeles FC,1,0,FT
+1653360,2026-12-03T02:00:00+00:00,339,Guatemala,Liga Nacional,2026,Quarter-finals,3662,Guastatoya,3667,Xelajú,1,0,FT
+1653454,2026-12-03T02:00:00+00:00,262,Mexico,Liga MX,2026,Apertura - Semi-finals,2281,Toluca,2295,Cruz Azul,2,1,FT
+1653641,2026-12-03T02:00:00+00:00,396,Nicaragua,Primera Division,2026,Apertura - Semi-finals,4645,Real Estelí,4641,Diriangén,2,0,FT
+1653396,2026-12-03T03:00:00+00:00,253,USA,Major League Soccer,2026,Round of 16,1596,San Jose Earthquakes,1600,Houston Dynamo,3,1,FT
+1644940,2026-12-03T08:00:00+00:00,424,Congo-DR,Ligue 1,2026,Regular Season - 9,24105,Anges Verts,6437,Vita Club,1,1,FT
+1516207,2026-12-03T09:00:00+00:00,369,Uzbekistan,Super League,2026,Regular Season - 30,4220,Pakhtakor,4223,Sogdiana,3,1,FT
+1611784,2026-12-03T09:00:00+00:00,1065,Ukraine,U19 League,2026,Regular Season - 12,7898,Dynamo Kyiv U19,23080,Obolon' Kyiv U19,2,0,FT
+1611804,2026-12-03T09:00:00+00:00,1065,Ukraine,U19 League,2026,Regular Season - 15,23077,LNZ Cherkasy U19,7929,Shakhtar Donetsk U19,3,2,FT
+1634852,2026-12-03T09:00:00+00:00,588,Myanmar,National League,2026,Regular Season - 5,12526,I.S.P.E,8015,Shan United,3,6,FT
+1648397,2026-12-03T09:00:00+00:00,1250,Indonesia,League Cup Indonesia,2026,Group Stage - 3,26647,Sumsel United,2447,PSMS Medan,2,1,FT
+1648398,2026-12-03T09:00:00+00:00,1250,Indonesia,League Cup Indonesia,2026,Group Stage - 3,4232,PSBS Biak Numfor,26648,Tornado Pekanbaru,0,7,FT
+1507513,2026-12-03T09:30:00+00:00,1104,Georgia,Liga 3,2026,Regular Season - 30,3504,WIT Georgia,13860,Betlemi,9,1,FT
+1581906,2026-12-03T10:00:00+00:00,334,Ukraine,Persha Liga,2026,Regular Season - 8,14433,Chernihiv,3625,Inhulets,2,1,FT
+1630421,2026-12-03T10:00:00+00:00,18,World,AFC Champions League Two,2026,Group Stage - 6,948,Adelaide United,2769,BG Pathum United,1,2,FT
+1630422,2026-12-03T10:00:00+00:00,18,World,AFC Champions League Two,2026,Group Stage - 6,4204,Home United,4457,Wofoo Tai Po,3,0,FT
+1630423,2026-12-03T10:00:00+00:00,18,World,AFC Champions League Two,2026,Group Stage - 6,303,Machida Zelvia,4206,Tampines Rovers,2,1,FT
+1630424,2026-12-03T10:00:00+00:00,18,World,AFC Champions League Two,2026,Group Stage - 6,833,Shanghai Shenhua,5396,Svay Rieng,1,0,FT
+1649091,2026-12-03T10:00:00+00:00,206,Turkey,Türkiye Kupası,2026,Semi-finals,6513,Bitlis Özgüzelderespor,1004,Kasımpaşa,0,3,FT
+1617104,2026-12-03T11:00:00+00:00,453,Spain,Tercera División RFEF - Group 15,2026,Group 15 - 14,26553,Aoiz,9845,Beti Onak,2,1,FT
+1617106,2026-12-03T11:00:00+00:00,453,Spain,Tercera División RFEF - Group 15,2026,Group 15 - 14,17609,Avance Ezcabarte,15320,Bidezarra,4,1,FT
+1648203,2026-12-03T11:00:00+00:00,108,Poland,Cup,2026,Round of 16,6941,Górnik Łęczna,341,Wisla Plock,2,3,FT
+1516201,2026-12-03T11:15:00+00:00,369,Uzbekistan,Super League,2026,Regular Season - 30,4210,Bunyodkor,4221,Qizilqum,1,2,FT
+1516202,2026-12-03T11:15:00+00:00,369,Uzbekistan,Super League,2026,Regular Season - 30,4224,Dinamo Samarqand,4225,Surkhon,1,1,FT
+1516203,2026-12-03T11:15:00+00:00,369,Uzbekistan,Super League,2026,Regular Season - 30,3695,Lokomotiv,4211,Buxoro,4,2,FT
+1516205,2026-12-03T11:15:00+00:00,369,Uzbekistan,Super League,2026,Regular Season - 30,4216,Navbahor,4212,Kokand-1912,2,1,FT
+1516206,2026-12-03T11:15:00+00:00,369,Uzbekistan,Super League,2026,Regular Season - 30,4219,Olmaliq,4209,Andijan,3,0,FT
+1516208,2026-12-03T11:15:00+00:00,369,Uzbekistan,Super League,2026,Regular Season - 30,16381,Xorazm,4215,Nasaf,0,2,FT
+1653379,2026-12-03T11:30:00+00:00,665,Kosovo,Cup,2026,Round of 32,25421,FC Besa Peja,12772,Gjilani,0,4,FT
+1653381,2026-12-03T11:30:00+00:00,665,Kosovo,Cup,2026,Round of 32,14392,Drenica Skënderaj,15579,Ramiz Sadiku,3,2,FT
+1653382,2026-12-03T11:30:00+00:00,665,Kosovo,Cup,2026,Round of 32,14393,Dukagjini,27238,KF Lepenci,5,2,FT
+1653383,2026-12-03T11:30:00+00:00,665,Kosovo,Cup,2026,Round of 32,12733,Ballkani,27239,Shkolla E Futbollit Istogu 03,2,0,FT
+1653385,2026-12-03T11:30:00+00:00,665,Kosovo,Cup,2026,Round of 32,15574,Kika,4132,Feronikeli,0,0,AET
+1653388,2026-12-03T11:30:00+00:00,665,Kosovo,Cup,2026,Round of 32,26793,Tefik Canga,680,Prishtina,0,5,FT
+1653391,2026-12-03T11:30:00+00:00,665,Kosovo,Cup,2026,Round of 32,14396,Vushtrria,20690,Vjosa,0,0,PEN
+1653393,2026-12-03T11:30:00+00:00,665,Kosovo,Cup,2026,Round of 32,28746,Sharri,14281,Drita,0,5,FT
+1630586,2026-12-03T12:00:00+00:00,400,Zambia,Super League,2026,Regular Season - 3,7455,Kansanshi Dynamos,5211,Power Dynamos,0,0,FT
+1648399,2026-12-03T12:00:00+00:00,1250,Indonesia,League Cup Indonesia,2026,Group Stage - 3,2456,Semen Padang,4236,PSPS,0,3,FT
+1630425,2026-12-03T12:15:00+00:00,18,World,AFC Champions League Two,2026,Group Stage - 6,4453,Kitchee,10108,Kuching FA,2,0,FT
+1630426,2026-12-03T12:15:00+00:00,18,World,AFC Champions League Two,2026,Group Stage - 6,5394,Phnom Penh Crown,2746,Gangwon FC,0,2,FT
+1642080,2026-12-03T12:15:00+00:00,390,Lebanon,Premier League,2026,Regular Season - 9,4576,Shabab Al Sahel,4578,Tripoli SC,2,1,FT
+1642081,2026-12-03T12:15:00+00:00,390,Lebanon,Premier League,2026,Regular Season - 9,4570,Al Nejmeh,22812,Reyady Abaseya,4,1,FT
+1594922,2026-12-03T12:30:00+00:00,887,Egypt,Second League,2026,Regular Season - 15,16432,El Mansura,18031,El Seka El Hadid,2,2,FT
+1594923,2026-12-03T12:30:00+00:00,887,Egypt,Second League,2026,Regular Season - 15,20458,Kahraba Ismailia,1576,Haras El Hodood,2,0,FT
+1594924,2026-12-03T12:30:00+00:00,887,Egypt,Second League,2026,Regular Season - 15,15736,Pharco,1030,Ismaily SC,2,0,FT
+1594925,2026-12-03T12:30:00+00:00,887,Egypt,Second League,2026,Regular Season - 15,25472,Team,2617,AL Nasr SC,0,1,FT
+1649094,2026-12-03T12:30:00+00:00,206,Turkey,Türkiye Kupası,2026,Semi-finals,3588,Eyüpspor,6536,Muş Sport Klübü,1,2,FT
+1653796,2026-12-03T12:30:00+00:00,1157,Brazil,Paraense U20,2026,Quarter-finals,25212,Paysandu PA U20,25433,Capitão Poço U20,2,1,FT
+1653797,2026-12-03T12:30:00+00:00,1157,Brazil,Paraense U20,2026,Quarter-finals,20390,Remo U20,13002,Desportiva Paraense U20,6,1,FT
+1654031,2026-12-03T12:30:00+00:00,760,Liberia,LFA First Division,2026,Regular Season - 13,28535,Golden Dream,4048,Discoveries,2,2,FT
+1654032,2026-12-03T12:30:00+00:00,760,Liberia,LFA First Division,2026,Regular Season - 13,25193,Shaita,25191,Black Man Warrior,0,2,FT
+1642082,2026-12-03T12:45:00+00:00,390,Lebanon,Premier League,2026,Regular Season - 9,4569,Al Ansar,26399,Jwaaya FC,1,0,FT
+1643069,2026-12-03T12:45:00+00:00,301,United-Arab-Emirates,Pro League,2026,Regular Season - 10,2875,Al Wahda FC,2872,Al-Wasl FC,1,2,FT
+1649603,2026-12-03T12:45:00+00:00,290,Iran,Persian Gulf Pro League,2026,Regular Season - 15,2738,ZOB Ahan,2733,Esteghlal FC,1,2,FT
+1628063,2026-12-03T13:00:00+00:00,542,Iraq,Iraqi League,2026,Regular Season - 16,8009,Al Quwa Al Jawiya,15547,Zakho,0,0,FT
+1635349,2026-12-03T13:00:00+00:00,585,Uganda,Premier League,2026,Regular Season - 13,6422,KCCA,20297,Blacks Power,5,1,FT
+1642538,2026-12-03T13:00:00+00:00,583,Greece,Gamma Ethniki - Group 8,2026,Group 8 - 11,7513,Ionikos,13931,PAO Rouf,1,2,FT
+1645712,2026-12-03T13:00:00+00:00,425,Syria,Premier League,2026,Regular Season - 8,9123,Shorta,28525,Qamishli,2,0,FT
+1649292,2026-12-03T13:00:00+00:00,584,Libya,Premier League,2026,Regular season,25455,Al-Magd,12429,Al-Khmes,3,1,FT
+1649297,2026-12-03T13:00:00+00:00,584,Libya,Premier League,2026,Regular season,12426,Al Ta'awon,12431,Al-Tahaddi,0,1,FT
+1649634,2026-12-03T13:00:00+00:00,387,Jordan,League,2026,Regular Season - 10,4535,Al Salt,17472,Al Arabi,1,2,FT
+1650307,2026-12-03T13:00:00+00:00,305,Qatar,Stars League,2026,Regular Season - 12,2916,Al Shamal,2905,Al-Arabi SC,1,0,FT
+1653631,2026-12-03T13:00:00+00:00,587,World,World Cup - U17,2026,Round of 16,12510,Italy U17,17942,Belgium U17,2,0,FT
+1642134,2026-12-03T13:05:00+00:00,406,Oman,Professional League,2026,Regular Season - 9,5330,Dhofar,5329,Al-Shabab,1,0,FT
+1651404,2026-12-03T14:00:00+00:00,666,World,Friendlies Women,2026,Friendly International Women,27208,USA U23 W,1977,Chile W,3,1,FT
+1653632,2026-12-03T14:00:00+00:00,587,World,World Cup - U17,2026,Round of 16,17945,Croatia U17,12500,Argentina U17,2,4,FT
+1647212,2026-12-03T14:20:00+00:00,331,Kuwait,Division 1,2026,Regular Season - 5,3544,Burgan,26630,Sporty,6,0,FT
+1647213,2026-12-03T14:20:00+00:00,331,Kuwait,Division 1,2026,Regular Season - 5,28487,Ittihad Al-Shorta,26631,Al Jazira,1,2,FT
+1647214,2026-12-03T14:20:00+00:00,331,Kuwait,Division 1,2026,Regular Season - 5,3545,Khaitan,3546,Yarmouk,1,1,FT
+1645897,2026-12-03T14:30:00+00:00,411,Cameroon,Elite One,2027,Regular Season - 8,5560,Canon,20799,Aigle Royal de Moungo,1,0,FT
+1645898,2026-12-03T14:30:00+00:00,411,Cameroon,Elite One,2027,Regular Season - 8,16524,Dynamo de Douala,25430,Union Abong-Mbang,3,1,FT
+1645900,2026-12-03T14:30:00+00:00,411,Cameroon,Elite One,2027,Regular Season - 8,20800,Victoria United,5398,APEJES Academy,6,3,FT
+1603095,2026-12-03T14:40:00+00:00,307,Saudi-Arabia,Pro League,2026,Regular Season - 14,2940,Al Shabab,2934,Al-Ettifaq,1,0,FT
+1603096,2026-12-03T14:45:00+00:00,307,Saudi-Arabia,Pro League,2026,Regular Season - 14,2936,Al Taawon,2951,Abha,2,1,FT
+1617108,2026-12-03T15:00:00+00:00,453,Spain,Tercera División RFEF - Group 15,2026,Group 15 - 14,9851,Huarte,9583,Izarra,1,5,FT
+1640309,2026-12-03T15:00:00+00:00,895,Egypt,League Cup,2026,Group Stage - 3,18021,Asyut Petrol,1575,El Mokawloon,0,2,FT
+1649086,2026-12-03T15:00:00+00:00,206,Turkey,Türkiye Kupası,2026,Semi-finals,1010,Ankaragücü,997,Gençlerbirliği S.K.,1,3,FT
+1653633,2026-12-03T15:00:00+00:00,587,World,World Cup - U17,2026,Round of 16,12502,Brazil U17,21302,Morocco U17,2,0,FT
+1642135,2026-12-03T15:20:00+00:00,406,Oman,Professional League,2026,Regular Season - 9,7506,Fanja,7504,Al Seeb,0,0,FT
+1643070,2026-12-03T15:25:00+00:00,301,United-Arab-Emirates,Pro League,2026,Regular Season - 10,2871,Al-Jazira,2865,Al Ain,2,1,FT
+1617109,2026-12-03T15:30:00+00:00,453,Spain,Tercera División RFEF - Group 15,2026,Group 15 - 14,5270,Mutilvera,9854,Pamplona,3,0,FT
+1628061,2026-12-03T15:30:00+00:00,542,Iraq,Iraqi League,2026,Regular Season - 16,26598,Mosul,11065,Al Minaa Basra,2,0,FT
+1650308,2026-12-03T15:30:00+00:00,305,Qatar,Stars League,2026,Regular Season - 12,2896,Al Ahli Doha,2895,Al Sadd,2,2,FT
+1603622,2026-12-03T16:00:00+00:00,318,Cyprus,1. Division,2026,Regular Season - 12,3408,Aris,14126,Omonia 29is Maiou,1,0,FT
+1617105,2026-12-03T16:00:00+00:00,453,Spain,Tercera División RFEF - Group 15,2026,Group 15 - 14,28120,Doneztebe FT,9857,Txantrea,1,0,FT
+1621690,2026-12-03T16:00:00+00:00,496,Israel,Liga Alef,2026,South - 12,4498,Hapoel Marmorek,6167,Hapoel Sderot,1,3,FT
+1621692,2026-12-03T16:00:00+00:00,496,Israel,Liga Alef,2026,South - 12,4490,Hapoel Ramat HaSharon,17996,FC Jerusalem,0,0,FT
+1635348,2026-12-03T16:00:00+00:00,585,Uganda,Premier League,2026,Regular Season - 13,26700,Entebbe UPPC,12452,Express,0,1,FT
+1648208,2026-12-03T16:00:00+00:00,108,Poland,Cup,2026,Round of 16,3487,Nieciecza,336,Jagiellonia,0,3,FT
+1649293,2026-12-03T16:00:00+00:00,584,Libya,Premier League,2026,Regular season,22703,Al Malaab El Libby,12430,Al-Madina,0,1,FT
+1649635,2026-12-03T16:00:00+00:00,387,Jordan,League,2026,Regular Season - 10,4533,Al Jazeera,4532,Al Hussein,1,3,FT
+1651261,2026-12-03T16:00:00+00:00,417,Bahrain,Premier League,2026,Regular Season - 9,5580,Al Ahli,5479,Al Najma,1,1,FT
+1651262,2026-12-03T16:00:00+00:00,417,Bahrain,Premier League,2026,Regular Season - 9,10234,Al Ittifaq Maqaba,10238,Sitra,0,2,FT
+1653634,2026-12-03T16:00:00+00:00,587,World,World Cup - U17,2026,Round of 16,12520,Spain U17,17972,Republic of Ireland U17,1,0,FT
+1654033,2026-12-03T16:00:00+00:00,760,Liberia,LFA First Division,2026,Regular Season - 13,16144,Freeport,28536,District 17,4,1,FT
+1654034,2026-12-03T16:00:00+00:00,760,Liberia,LFA First Division,2026,Regular Season - 13,16146,NPA Anchors,16143,BEA Mountain,0,3,FT
+1551112,2026-12-03T16:30:00+00:00,172,Bulgaria,First League,2026,Regular Season - 10,646,Levski Sofia,566,Ludogorets,0,1,FT
+1557995,2026-12-03T16:30:00+00:00,373,Slovenia,1. SNL,2026,Regular Season - 6,4360,Celje,4378,Radomlje,5,1,FT
+1560225,2026-12-03T16:45:00+00:00,271,Hungary,NB I,2026,Regular Season - 5,651,Ferencvarosi TC,576,Budapest Honved,1,0,FT
+1548504,2026-12-03T17:00:00+00:00,210,Croatia,HNL,2026,Regular Season - 2,561,HNK Rijeka,620,Dinamo Zagreb,1,2,FT
+1603624,2026-12-03T17:00:00+00:00,318,Cyprus,1. Division,2026,Regular Season - 12,3424,Krasava Ypsonas,3401,Nea Salamis,0,4,FT
+1603626,2026-12-03T17:00:00+00:00,318,Cyprus,1. Division,2026,Regular Season - 12,3402,Omonia Nicosia,3403,Pafos,0,0,FT
+1621403,2026-12-03T17:00:00+00:00,496,Israel,Liga Alef,2026,North - 12,6164,Hapoel Migdal HaEmek,20101,Hapoel Ironi Karmiel,1,1,FT
+1621404,2026-12-03T17:00:00+00:00,496,Israel,Liga Alef,2026,North - 12,6197,Maccabi Neve Sha'anan,4502,Ironi Nesher,2,0,FT
+1653644,2026-12-03T17:00:00+00:00,762,Mauritania,Premier League,2026,Regular Season - 8,20470,Gendrim,21987,Pompiers,0,1,FT
+1590105,2026-12-03T17:30:00+00:00,310,Albania,Superliga,2026,Regular Season - 14,20406,AF Elbasani,694,Tirana,0,1,FT
+1590107,2026-12-03T17:30:00+00:00,310,Albania,Superliga,2026,Regular Season - 14,708,Partizani,3327,Egnatia Rrogozhinë,0,3,FT
+1603091,2026-12-03T17:30:00+00:00,307,Saudi-Arabia,Pro League,2026,Regular Season - 14,2932,Al-Hilal Saudi FC,26738,Al Diriyah,3,0,FT
+1649097,2026-12-03T17:30:00+00:00,206,Turkey,Türkiye Kupası,2026,Semi-finals,994,Göztepe,21995,Talasgücü Belediyespor,3,2,FT
+1555558,2026-12-03T17:45:00+00:00,383,Israel,Ligat Ha'al,2026,Regular Season - 12,563,Hapoel Beer Sheva,4481,Bnei Sakhnin,0,0,FT
+1648193,2026-12-03T17:45:00+00:00,90,Netherlands,KNVB Beker,2026,Round of 32,208,Emmen,207,Utrecht,2,5,FT
+1555557,2026-12-03T18:00:00+00:00,383,Israel,Ligat Ha'al,2026,Regular Season - 12,4501,Hapoel Tel Aviv,4505,Maccabi Netanya,5,1,FT
+1632281,2026-12-03T18:00:00+00:00,285,Romania,Cupa României,2026,Group Stage - 3,22000,FC Bacau,2578,FC Voluntari,1,2,FT
+1632289,2026-12-03T18:00:00+00:00,285,Romania,Cupa României,2026,Group Stage - 3,6899,Sporting Lieşti,2586,Chindia Targoviste,3,3,FT
+1632290,2026-12-03T18:00:00+00:00,285,Romania,Cupa României,2026,Group Stage - 3,632,Universitatea Craiova,635,Dinamo Bucuresti,3,0,FT
+1640311,2026-12-03T18:00:00+00:00,895,Egypt,League Cup,2026,Group Stage - 3,1039,El Geish,1572,Al Ittihad,1,1,FT
+1651661,2026-12-03T18:00:00+00:00,143,Spain,Copa del Rey,2026,Round of 64,9791,Atlético Paso,536,Sevilla,1,8,FT
+1651676,2026-12-03T18:00:00+00:00,143,Spain,Copa del Rey,2026,Round of 64,9736,Real Ávila,546,Getafe,1,0,FT
+1653398,2026-12-03T18:00:00+00:00,113,Sweden,Allsvenskan,2026,Final,2171,Varbergs BoIS FC,2166,Orgryte IS,1,1,FT
+1653798,2026-12-03T18:00:00+00:00,1157,Brazil,Paraense U20,2026,Quarter-finals,28663,Tesla U20,26563,Tapajos U20,1,1,PEN
+1617107,2026-12-03T18:30:00+00:00,453,Spain,Tercera División RFEF - Group 15,2026,Group 15 - 14,28121,Gazte Berriak,9849,Cortes,1,1,FT
+1617112,2026-12-03T18:30:00+00:00,453,Spain,Tercera División RFEF - Group 15,2026,Group 15 - 14,9847,Cirbonero,9855,San Juan,2,0,FT
+1649290,2026-12-03T18:30:00+00:00,584,Libya,Premier League,2026,Regular season,8053,Al-Ittihad,12436,Asswehly,1,1,FT
+1653799,2026-12-03T18:30:00+00:00,1157,Brazil,Paraense U20,2026,Quarter-finals,25222,Águia de Marabá U20,25016,Tuna Luso PA U20,0,3,FT
+1615888,2026-12-03T18:45:00+00:00,449,Spain,Tercera División RFEF - Group 11,2026,Group 11 - 14,9789,Santanyí,8151,Andratx,1,1,FT
+1623292,2026-12-03T19:00:00+00:00,1039,World,Premier League International Cup,2026,Group Stage,11910,Middlesbrough U21,22419,Monaco U21,3,4,FT
+1645564,2026-12-03T19:00:00+00:00,344,Bolivia,Primera División,2026,Apertura - 28,17760,San Antonio Bulo Bulo,22266,Gualberto Villarroel SJ,2,1,FT
+1648199,2026-12-03T19:00:00+00:00,90,Netherlands,KNVB Beker,2026,Round of 32,414,Roda,1238,RKAV Volendam,2,2,PEN
+1648692,2026-12-03T19:00:00+00:00,121,Denmark,DBU Pokalen,2026,Quarter-finals,625,Lyngby,398,FC Nordsjaelland,4,0,FT
+1653468,2026-12-03T19:00:00+00:00,666,World,Friendlies Women,2026,Friendly International Women,19092,Burkina Faso W,27152,Morocco U23 W,3,2,FT
+1646673,2026-12-03T19:30:00+00:00,209,Switzerland,Schweizer Cup,2026,Round of 16,1015,Neuchatel Xamax FC,2184,Servette FC,0,3,FT
+1574797,2026-12-03T19:45:00+00:00,63,France,Ligue 3,2026,Regular Season - 14,88,Caen,9932,Cannes,0,3,FT
+1557496,2026-12-03T20:00:00+00:00,39,England,Premier League,2026,Regular Season - 13,47,Tottenham,36,Fulham,1,1,FT
+1638134,2026-12-03T20:00:00+00:00,137,Italy,Coppa Italia,2026,Round of 16,496,Juventus,488,Sassuolo,2,1,FT
+1648189,2026-12-03T20:00:00+00:00,90,Netherlands,KNVB Beker,2026,Round of 32,194,Ajax,421,Den Bosch,5,2,FT
+1651658,2026-12-03T20:00:00+00:00,143,Spain,Copa del Rey,2026,Round of 64,9380,Amorebieta,727,Osasuna,0,3,FT
+1651662,2026-12-03T20:00:00+00:00,143,Spain,Copa del Rey,2026,Round of 64,9827,CD Coria,535,Malaga,0,2,FT
+1651670,2026-12-03T20:00:00+00:00,143,Spain,Copa del Rey,2026,Round of 64,5274,Real Jaén,532,Valencia,0,2,FT
+1651683,2026-12-03T20:00:00+00:00,143,Spain,Copa del Rey,2026,Round of 64,732,Zaragoza,9580,Burgos,5,0,FT
+1651873,2026-12-03T21:00:00+00:00,267,Chile,Copa Chile,2026,Semi-finals,2330,Coquimbo Unido,2323,Universidad de Chile,0,2,FT
+1653361,2026-12-03T21:00:00+00:00,339,Guatemala,Liga Nacional,2026,Quarter-finals,27883,Deportivo San Pedro,3645,Mixco,1,1,FT
+1653491,2026-12-03T21:00:00+00:00,1200,Mexico,Liga MX U21,2026,Apertura - Semi-finals,26839,Puebla U21,26843,Toluca U21,1,0,FT
+1652985,2026-12-03T21:30:00+00:00,906,Argentina,Reserve League,2026,Clausura - Semi-finals,18689,Independiente Res.,18681,Boca Juniors Res.,0,3,FT
+1632079,2026-12-03T22:00:00+00:00,252,Paraguay,Division Profesional - Clausura,2026,Clausura - 22,1185,Rubio NU,1176,Cerro Porteno,2,3,FT
+1645286,2026-12-03T23:00:00+00:00,568,Suriname,Eerste Divisie,2026,Group Stage,12213,Broki,10966,Inter Moengotapoe,1,1,FT
+1653400,2026-12-03T23:00:00+00:00,268,Uruguay,Primera División,2026,Final,2358,Liverpool Montevideo,2348,Penarol,1,1,FT
