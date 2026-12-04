@@ -12,3 +12,4 @@ run_at_utc,trigger,requests,leagues_ok,leagues_failed,new_predictions,new_absten
 2026-12-01 05:54,schedule,9,PL ELC BL1 SA PD FL1 DED PPL BSA,,20,0,5,
 2026-12-02 07:03,schedule,9,PL ELC BL1 SA PD FL1 DED PPL BSA,,0,0,1,1 eligible fixtures outside the daily sample
 2026-12-03 11:45,schedule,9,PL ELC BL1 SA PD FL1 DED PPL BSA,,7,0,10,1 eligible fixtures outside the daily sample
+2026-12-04 08:44,schedule,9,PL ELC BL1 SA PD FL1 DED PPL BSA,,10,0,10,32 eligible fixtures outside the daily sample
