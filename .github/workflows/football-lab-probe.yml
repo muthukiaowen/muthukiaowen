@@ -1,28 +1,28 @@
-name: Football Lab probe (manual, development branch only)
-# Runs once when the probe script changes on the development branch. Not scheduled. Writes a summary file only.
+name: Football Lab collector test (development branch only)
+# Runs once when the collector script changes on the development branch. Not scheduled.
 on:
   push:
     branches: [football-lab-dev]
-    paths: ['football-lab/probe/api_football_probe.py']
+    paths: ['football-lab/collector/collect_day.py']
 permissions:
   contents: write
 concurrency: football-lab-probe
 jobs:
-  probe:
+  collect:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - name: Probe API-Football coverage (summary only)
+      - name: Collect yesterday (one request)
         env:
           API_FOOTBALL_API_KEY: ${{ secrets.API_FOOTBALL_API_KEY }}
-        run: python football-lab/probe/api_football_probe.py football-lab/probe/api_football_coverage.json
-      - name: Commit summary
+        run: python football-lab/collector/collect_day.py "" football-lab/data/results_daily
+      - name: Commit
         run: |
           git config user.name "football-lab-bot"
           git config user.email "football-lab-bot@users.noreply.github.com"
-          git add football-lab/probe/api_football_coverage.json
-          git commit -m "Probe: API-Football coverage summary" || exit 0
+          git add football-lab/data/results_daily
+          git commit -m "Collector test: results for yesterday" || exit 0
           git push
