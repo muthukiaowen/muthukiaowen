@@ -1,0 +1,288 @@
+{
+ "ran_at_utc": "2026-12-04T15:42:09",
+ "key_present": true,
+ "calls": [
+  {
+   "path": "/status",
+   "params": {},
+   "http": 200,
+   "remaining_today": "99",
+   "errors": [],
+   "results": 0,
+   "paging": {
+    "current": 1,
+    "total": 1
+   }
+  },
+  {
+   "path": "/leagues",
+   "params": {
+    "country": "Switzerland"
+   },
+   "http": 200,
+   "remaining_today": "97",
+   "errors": [],
+   "results": 16,
+   "paging": {
+    "current": 1,
+    "total": 1
+   }
+  },
+  {
+   "path": "/leagues",
+   "params": {
+    "country": "Poland"
+   },
+   "http": 200,
+   "remaining_today": "96",
+   "errors": [],
+   "results": 11,
+   "paging": {
+    "current": 1,
+    "total": 1
+   }
+  },
+  {
+   "path": "/leagues",
+   "params": {
+    "country": "Portugal"
+   },
+   "http": 200,
+   "remaining_today": "95",
+   "errors": [],
+   "results": 19,
+   "paging": {
+    "current": 1,
+    "total": 1
+   }
+  },
+  {
+   "path": "/leagues",
+   "params": {
+    "country": "Norway"
+   },
+   "http": 200,
+   "remaining_today": "94",
+   "errors": [],
+   "results": 17,
+   "paging": {
+    "current": 1,
+    "total": 1
+   }
+  },
+  {
+   "path": "/fixtures",
+   "params": {
+    "league": 207,
+    "season": 2026,
+    "status": "FT"
+   },
+   "http": 200,
+   "remaining_today": null,
+   "errors": {
+    "plan": "Free plans do not have access to this season, try from 2022 to 2024."
+   },
+   "results": 0,
+   "paging": {
+    "current": 1,
+    "total": 1
+   }
+  },
+  {
+   "path": "/fixtures",
+   "params": {
+    "league": 106,
+    "season": 2026,
+    "status": "FT"
+   },
+   "http": 200,
+   "remaining_today": null,
+   "errors": {
+    "plan": "Free plans do not have access to this season, try from 2022 to 2024."
+   },
+   "results": 0,
+   "paging": {
+    "current": 1,
+    "total": 1
+   }
+  },
+  {
+   "path": "/fixtures",
+   "params": {
+    "league": 95,
+    "season": 2026,
+    "status": "FT"
+   },
+   "http": 200,
+   "remaining_today": null,
+   "errors": {
+    "plan": "Free plans do not have access to this season, try from 2022 to 2024."
+   },
+   "results": 0,
+   "paging": {
+    "current": 1,
+    "total": 1
+   }
+  },
+  {
+   "path": "/fixtures",
+   "params": {
+    "league": 104,
+    "season": 2026,
+    "status": "FT"
+   },
+   "http": 200,
+   "remaining_today": null,
+   "errors": {
+    "plan": "Free plans do not have access to this season, try from 2022 to 2024."
+   },
+   "results": 0,
+   "paging": {
+    "current": 1,
+    "total": 1
+   }
+  }
+ ],
+ "plan": {
+  "plan": "Free",
+  "active": true,
+  "requests": {
+   "current": 1,
+   "limit_day": 100
+  }
+ },
+ "leagues": [
+  {
+   "country": "Switzerland",
+   "id": 207,
+   "name": "Super League",
+   "current_season": 2026,
+   "season_start": "2026-07-25",
+   "season_end": "2027-02-07",
+   "coverage": {
+    "fixtures": {
+     "events": true,
+     "lineups": true,
+     "statistics_fixtures": true,
+     "statistics_players": true
+    },
+    "standings": true,
+    "players": true,
+    "top_scorers": true,
+    "top_assists": true,
+    "top_cards": true,
+    "injuries": false,
+    "predictions": true,
+    "odds": true
+   },
+   "seasons_listed": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "finished_fixtures": 0,
+   "first_date": null,
+   "last_date": null
+  },
+  {
+   "country": "Poland",
+   "id": 106,
+   "name": "Ekstraklasa",
+   "current_season": 2026,
+   "season_start": "2026-07-24",
+   "season_end": "2027-05-22",
+   "coverage": {
+    "fixtures": {
+     "events": true,
+     "lineups": true,
+     "statistics_fixtures": true,
+     "statistics_players": true
+    },
+    "standings": true,
+    "players": true,
+    "top_scorers": true,
+    "top_assists": true,
+    "top_cards": true,
+    "injuries": false,
+    "predictions": true,
+    "odds": true
+   },
+   "seasons_listed": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "finished_fixtures": 0,
+   "first_date": null,
+   "last_date": null
+  },
+  {
+   "country": "Portugal",
+   "id": 95,
+   "name": "Segunda Liga",
+   "current_season": 2026,
+   "season_start": "2026-08-08",
+   "season_end": "2027-05-16",
+   "coverage": {
+    "fixtures": {
+     "events": true,
+     "lineups": true,
+     "statistics_fixtures": true,
+     "statistics_players": true
+    },
+    "standings": true,
+    "players": true,
+    "top_scorers": true,
+    "top_assists": true,
+    "top_cards": true,
+    "injuries": false,
+    "predictions": true,
+    "odds": true
+   },
+   "seasons_listed": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "finished_fixtures": 0,
+   "first_date": null,
+   "last_date": null
+  },
+  {
+   "country": "Norway",
+   "id": 104,
+   "name": "1. Division",
+   "current_season": 2026,
+   "season_start": "2026-04-05",
+   "season_end": "2026-12-06",
+   "coverage": {
+    "fixtures": {
+     "events": true,
+     "lineups": true,
+     "statistics_fixtures": false,
+     "statistics_players": false
+    },
+    "standings": true,
+    "players": true,
+    "top_scorers": true,
+    "top_assists": true,
+    "top_cards": true,
+    "injuries": false,
+    "predictions": true,
+    "odds": true
+   },
+   "seasons_listed": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "finished_fixtures": 0,
+   "first_date": null,
+   "last_date": null
+  }
+ ]
+}
