@@ -1,0 +1,28 @@
+name: Football Lab probe (manual, development branch only)
+# Runs once when the probe script changes on the development branch. Not scheduled. Writes a summary file only.
+on:
+  push:
+    branches: [football-lab-dev]
+    paths: ['football-lab/probe/api_football_probe.py']
+permissions:
+  contents: write
+concurrency: football-lab-probe
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Probe API-Football coverage (summary only)
+        env:
+          API_FOOTBALL_API_KEY: ${{ secrets.API_FOOTBALL_API_KEY }}
+        run: python football-lab/probe/api_football_probe.py football-lab/probe/api_football_coverage.json
+      - name: Commit summary
+        run: |
+          git config user.name "football-lab-bot"
+          git config user.email "football-lab-bot@users.noreply.github.com"
+          git add football-lab/probe/api_football_coverage.json
+          git commit -m "Probe: API-Football coverage summary" || exit 0
+          git push
