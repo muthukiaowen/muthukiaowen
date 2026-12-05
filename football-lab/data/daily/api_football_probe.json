@@ -1,15 +1,15 @@
 {
- "checked_at_utc": "2026-12-05 12:16",
+ "checked_at_utc": "2026-12-05 22:23",
  "status_http": 200,
  "plan": "Free",
  "active": true,
  "requests": {
-  "current": 2,
+  "current": 4,
   "limit_day": 100
  },
  "status_errors": "[]",
  "fixtures_today_http": 200,
- "fixtures_today_count": 1056,
+ "fixtures_today_count": 1053,
  "fixtures_today_errors": "[]",
  "fixtures_today_leagues": 264,
  "fixtures_today_sample": {
@@ -30,12 +30,12 @@
   "World - Friendlies Women": 9,
   "Spain - Tercera Divisi\u00f3n RFEF - Group 4": 9,
   "Saudi-Arabia - Division 2": 9,
-  "Sudan - Sudani Premier League": 9,
   "Algeria - Ligue 2": 9,
   "France - National 2 - Group C": 9,
   "Romania - Liga II": 8,
   "Portugal - J\u00faniores U19": 8,
   "Germany - Regionalliga - SudWest": 8,
+  "Sudan - Sudani Premier League": 8,
   "Netherlands - Tweede Divisie": 8,
   "France - Ligue 3": 8
  }
