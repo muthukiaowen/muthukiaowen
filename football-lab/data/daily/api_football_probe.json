@@ -1,17 +1,17 @@
 {
- "checked_at_utc": "2026-12-05 02:56",
+ "checked_at_utc": "2026-12-05 12:16",
  "status_http": 200,
  "plan": "Free",
  "active": true,
  "requests": {
-  "current": 0,
+  "current": 2,
   "limit_day": 100
  },
  "status_errors": "[]",
  "fixtures_today_http": 200,
- "fixtures_today_count": 1058,
+ "fixtures_today_count": 1056,
  "fixtures_today_errors": "[]",
- "fixtures_today_leagues": 265,
+ "fixtures_today_leagues": 264,
  "fixtures_today_sample": {
   "Germany - U19 Bundesliga": 21,
   "Italy - Campionato Primavera - 2": 16,
