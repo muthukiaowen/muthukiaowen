@@ -1,11 +1,11 @@
 {
- "generated_at_utc": "2026-12-09 17:00",
+ "generated_at_utc": "2026-12-10 09:47",
  "pipeline_version": "DAILY-1.1",
  "engine_version": "GC-1.1",
- "frozen_total": 116,
- "predictions": 116,
+ "frozen_total": 122,
+ "predictions": 122,
  "abstentions": 0,
- "awaiting_result": 6,
+ "awaiting_result": 12,
  "chain_intact": true,
  "overall": {
   "scored": 110,
